@@ -1,0 +1,7 @@
+[
+    { "id":"1", "img": "img/LEMON PIE.jpg", "nombre": "Lemon Pie", "precio": 3000},
+    { "id":"2", "img": "img/ALFAJORES.jpg", "nombre": "Alfajor de Maicena", "precio": 900},
+    { "id":"3", "img": "img/BROWNIE.jpg", "nombre": "Brownie Red Velvet", "precio": 2500},
+    { "id":"4", "img": "img/COOKIES.jpg", "nombre": "Cookies", "precio": 1200},
+    { "id":"5", "img": "img/BUDIN.jpg", "nombre": "Budín Navideño", "precio": 3500}
+]
